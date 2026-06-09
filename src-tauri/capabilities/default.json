@@ -1,0 +1,25 @@
+{
+  "$schema": "https://schemas.tauri.app/config/v2/capability.schema.json",
+  "identifier": "default",
+  "description": "Default capabilities for SmartSacak Waiter",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "core:window:allow-set-title",
+    "barcode-scanner:allow-scan",
+    "barcode-scanner:allow-cancel",
+    "barcode-scanner:allow-check-permissions",
+    "barcode-scanner:allow-request-permissions",
+    "notification:allow-notify",
+    "notification:allow-is-permission-granted",
+    "notification:allow-request-permission",
+    "notification:allow-create-channel",
+    "notification:allow-list-channels",
+    "store:allow-get",
+    "store:allow-set",
+    "store:allow-save",
+    "store:allow-delete",
+    "store:allow-load",
+    "shell:allow-open"
+  ]
+}
